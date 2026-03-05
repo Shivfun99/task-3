@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Portfolio Website</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Beginner-friendly interactive portfolio project demonstrating DOM, events and localStorage">
+  <!-- Beginner-friendly comments: link the JS at the end for DOM readiness -->
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MyPortfolio</div>
+    <nav class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#todo">To-Do</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="controls">
+      <button id="darkToggle" aria-label="Toggle dark mode">Toggle Dark</button>
+      <button id="toggleAboutBtn">Show/Hide About</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div>
+        <h1>Hi, I'm Jane Doe</h1>
+        <p class="intro">A front-end developer building interactive web experiences.</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <p>I enjoy learning JavaScript and building projects that people can interact with.</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="card">
+          <img src="images/photo1.svg" alt="Project 1">
+          <h3>Project One</h3>
+          <p>Short description of project one.</p>
+          <a class="btn" href="#">View</a>
+        </article>
+        <article class="card">
+          <img src="images/photo2.svg" alt="Project 2">
+          <h3>Project Two</h3>
+          <p>Short description of project two.</p>
+          <a class="btn" href="#">View</a>
+        </article>
+        <article class="card">
+          <img src="images/photo3.svg" alt="Project 3">
+          <h3>Project Three</h3>
+          <p>Short description of project three.</p>
+          <a class="btn" href="#">View</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Image Gallery / Slider -->
+    <section id="gallery" class="gallery">
+      <h2>Image Gallery</h2>
+      <div class="slider">
+        <button id="prevBtn" class="slider-btn">◀</button>
+        <img id="sliderImage" src="images/photo1.svg" alt="Gallery image">
+        <button id="nextBtn" class="slider-btn">▶</button>
+      </div>
+    </section>
+
+    <!-- To-Do List Section -->
+    <section id="todo" class="todo">
+      <h2>To-Do List</h2>
+      <div class="todo-controls">
+        <input id="taskInput" type="text" placeholder="New task">
+        <button id="addTaskBtn">Add Task</button>
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text">
+        <small class="error" id="nameError"></small>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email">
+        <small class="error" id="emailError"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <small class="error" id="messageError"></small>
+
+        <button type="submit" id="submitBtn">Submit</button>
+        <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Jane Doe — Built with vanilla JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

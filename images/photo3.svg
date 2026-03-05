@@ -1,0 +1,7 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F59E0B"></rect>
+  <polygon points="200,60 320,240 80,240" fill="#FBBF24"></polygon>
+  <text x="200" y="260" font-size="30" text-anchor="middle" fill="white" font-family="Arial">
+    Project 3
+  </text>
+</svg>

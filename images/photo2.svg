@@ -1,0 +1,7 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#10B981"></rect>
+  <rect x="120" y="80" width="160" height="140" rx="20" fill="#34D399"></rect>
+  <text x="200" y="160" font-size="30" text-anchor="middle" fill="white" font-family="Arial">
+    Project 2
+  </text>
+</svg>
